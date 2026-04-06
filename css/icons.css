@@ -1,0 +1,139 @@
+/* ============================================================
+   Atlanta Medical Clinic – Icon System
+   Uses Font Awesome 6 Free via CDN
+   All emoji removed; consistent professional icon language.
+   ============================================================ */
+
+/* ── Inline icon helpers ───────────────────────────────────── */
+.icon-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Colored icon circles used in benefit lists, steps, trust items */
+.icon-circle {
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 1.05rem;
+}
+.icon-circle.blue   { background: var(--primary-light); color: var(--primary); }
+.icon-circle.rose   { background: var(--accent-light);  color: var(--accent); }
+.icon-circle.teal   { background: var(--teal-light);    color: var(--teal); }
+.icon-circle.amber  { background: #fef3c7;              color: #92400e; }
+.icon-circle.white  { background: rgba(255,255,255,.15); color: #fff; }
+.icon-circle.dark   { background: rgba(255,255,255,.08); color: rgba(255,255,255,.9); }
+
+/* Stat icon — used in hero stats row */
+.stat-icon { font-size: 1.1rem; opacity: .75; margin-bottom: 4px; }
+
+/* Symptom chip icon column */
+.symptom-icon {
+  width: 48px; height: 48px;
+  border-radius: 12px;
+  background: var(--primary-light);
+  color: var(--primary);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.15rem;
+  flex-shrink: 0;
+  transition: background var(--transition), color var(--transition);
+}
+.symptom-chip:hover .symptom-icon { background: var(--accent-light); color: var(--accent); }
+
+/* Card icon squares */
+.card-icon-sq {
+  width: 52px; height: 52px;
+  border-radius: 14px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.2rem;
+  margin-bottom: 16px;
+  flex-shrink: 0;
+}
+.card-icon-sq.blue  { background: var(--primary-light); color: var(--primary); }
+.card-icon-sq.rose  { background: var(--accent-light);  color: var(--accent); }
+.card-icon-sq.teal  { background: var(--teal-light);    color: var(--teal); }
+.card-icon-sq.amber { background: #fef3c7;              color: #92400e; }
+
+/* Step number circle */
+.step-num-icon {
+  width: 48px; height: 48px; min-width: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  color: #fff;
+  font-weight: 700;
+  font-size: 1rem;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+
+/* FAQ toggle icon */
+.faq-toggle-icon {
+  width: 30px; height: 30px;
+  border-radius: 50%;
+  background: var(--primary-light);
+  color: var(--primary);
+  display: flex; align-items: center; justify-content: center;
+  font-size: .85rem;
+  flex-shrink: 0;
+  transition: transform var(--transition), background var(--transition), color var(--transition);
+}
+.faq-item.open .faq-toggle-icon {
+  transform: rotate(45deg);
+  background: var(--primary);
+  color: #fff;
+}
+
+/* Credential list icon */
+.cred-icon {
+  color: var(--primary);
+  width: 20px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+/* Alert icon */
+.alert-icon { font-size: 1rem; flex-shrink: 0; margin-top: 2px; }
+
+/* Benefit list check icon */
+.benefit-check {
+  color: var(--teal);
+  font-size: 1rem;
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+.benefit-x     { color: #ef4444; font-size: 1rem; flex-shrink: 0; margin-top: 3px; }
+.benefit-maybe { color: #f59e0b; font-size: 1rem; flex-shrink: 0; margin-top: 3px; }
+
+/* Phone / contact icons in footer */
+.footer-icon { color: var(--accent); font-size: .9rem; flex-shrink: 0; margin-top: 3px; }
+
+/* Trust bar icon */
+.trust-icon { color: var(--primary); font-size: 1rem; }
+
+/* Floating CTA — no emoji, text only with icon */
+.float-cta i { font-size: .9rem; }
+
+/* Section eyebrow accent line */
+.eyebrow-line {
+  display: flex; align-items: center; gap: 10px;
+  color: var(--accent);
+  font-size: .8rem;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+.eyebrow-line::before, .eyebrow-line::after {
+  content: '';
+  height: 1.5px;
+  background: var(--accent);
+  flex: 1;
+  opacity: .35;
+}
+.eyebrow-line.left::after  { display: none; }
+.eyebrow-line.center { justify-content: center; }
